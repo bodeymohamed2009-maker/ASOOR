@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aser Mohamed — Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" xintegrity="sha512-z3gLpd7y8r+FzG7N8r3G4a7y4C5y6h5K5D6L5B5j5f6b5f4y5" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    /* Base */
+    :root {
+      --bg: #05060a;
+      --glass: rgba(255, 255, 255, 0.04);
+      --neon1: #00ffff; /* Bright Cyan */
+      --neon2: #ff00ff; /* Vibrant Magenta */
+      --neon3: #8a2be2; /* Blue Violet */
+      --neon4: #ffea00; /* Glowing Gold */
+    }
+    html, body {
+      height: 100%;
+    }
+    body {
+      margin: 0;
+      font-family: Inter, 'Poppins', system-ui, sans-serif;
+      background: var(--bg);
+      color: #e6eef8;
+      overflow-x: hidden;
+    }
+    .panel {
+      background: var(--glass);
+      padding: 1.5rem;
+      border-radius: 1rem;
+      border: 1px solid rgba(255, 255, 255, 0.03);
+      box-shadow: 0 6px 40px rgba(0, 0, 0, 0.6);
+    }
+    .text-glow-cyan {
+      text-shadow: 0 0 10px var(--neon1), 0 0 20px var(--neon1), 0 0 30px var(--neon1);
+    }
+    .text-glow-magenta {
+      text-shadow: 0 0 10px var(--neon2), 0 0 20px var(--neon2), 0 0 30px var(--neon2);
+    }
+    .text-glow-violet {
+      text-shadow: 0 0 10px var(--neon3), 0 0 20px var(--neon3), 0 0 30px var(--neon3);
+    }
+    .social-btn {
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .social-btn:hover {
+      transform: translateY(-5px) scale(1.05);
+      box-shadow: 0 0 15px var(--neon1), 0 0 30px var(--neon2);
+    }
+  </style>
+</head>
+<body class="bg-gray-950 text-gray-100">
+
+  <!-- Main Container -->
+  <div class="container mx-auto p-4 md:p-8">
+
+    <!-- Hero Section -->
+    <header class="flex flex-col md:flex-row items-center justify-center text-center md:text-right mt-16 md:mt-32">
+      <div class="md:w-1/2 md:pr-12">
+        <!-- Changed the name to English and adjusted font size for better balance -->
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-4 text-gray-300">
+          Aser Mohamed
+        </h1>
+        <p class="text-xl md:text-2xl font-light text-gray-400 mb-6">
+          مصور فوتوغرافي برؤية سينمائية
+        </p>
+        <p class="text-lg text-gray-500 max-w-xl mx-auto md:mx-0">
+          أقوم بتحويل اللحظات العادية إلى حكايات مرئية باستخدام الألوان الجريئة والإضاءة الديناميكية. كل لقطة هي لوحة فنية تحكي قصة.
+        </p>
+        <div class="mt-8 flex justify-center md:justify-end gap-6">
+          <!-- Updated Facebook link -->
+          <a href="https://www.facebook.com/share/1Euh229d4k/" class="social-btn text-3xl text-gray-400 hover:text-white" title="فيسبوك">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <!-- Updated Instagram link and removed YouTube -->
+          <a href="https://www.instagram.com/asser_h0?igsh=YmV3dzg4MWhzZWF1" class="social-btn text-3xl text-gray-400 hover:text-white" title="انستجرام">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+      <div class="md:w-1/2 mt-8 md:mt-0 flex justify-center">
+        <div class="panel p-2 rounded-full border-2 border-gray-800 shadow-lg">
+          <!-- The main profile picture has been updated -->
+          <img src="https://scontent.fcai19-8.fna.fbcdn.net/v/t39.30808-1/525363770_1280960703429594_5150839801144475609_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=105&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeEe-u_sqVBm1P80cy_5ddZsxa6H1D89PoPFrofUPz0-gxa5VC2qY36jrsT7gUoB34WmMwi0ghVLnecFK96BBJLi&_nc_ohc=IdKSfYe_AN0Q7kNvwHyeyBo&_nc_oc=AdmuCYLCJGFZEpEsQ2vVjDBUvlMew9v-DKchyErPf6zzBIqOiUf9M0uHzSGJz_5W90I&_nc_zt=24&_nc_ht=scontent.fcai19-8.fna&_nc_gid=JaHRKeoNR2TJICoqaAFUPQ&oh=00_AfYS3bNq7kG7YkUkjZO5KF07vO2A_2lX7ENFppTiW7-j9A&oe=68D272A6" alt="صورة آسر محمد" class="rounded-full w-48 h-48 md:w-64 md:h-64 object-cover">
+        </div>
+      </div>
+    </header>
+
+    <!-- Portfolio Section -->
+    <section class="mt-20 text-center">
+      <h2 class="text-4xl font-bold mb-12 text-fill-gradient">أعمالي المميزة</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- 3 Cards -->
+        <div class="panel group relative overflow-hidden rounded-xl cursor-pointer">
+          <!-- The image link was updated to fix the display issue -->
+          <img src="https://scontent.fcai19-8.fna.fbcdn.net/v/t39.30808-6/547620207_1319710566221274_3922077348289637037_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGZN8FmRJCBckHFzAGo4f_IvnTgq1Bx9s--dOCrUHH2z3uQYnr35e1mtxhe_7iCNC_H5aSzxD8di-g7cf8cP4-o&_nc_ohc=pNS04LtflmAQ7kNvwHLR1pK&_nc_oc=Admm9tfsBEMhYF6VyK8xpINTuKoV0_kkf0XDASQkRONT7T5ZXVFOtgBZkyZS2CIF5ig&_nc_zt=23&_nc_ht=scontent.fcai19-8.fna&_nc_gid=ZbY1Dp_bsuQw6370-KBVAA&oh=00_AfbHrmpMLhXTHERtV-hzOvU2KVjtk1K7yeScCXmb06nvgQ&oe=68D27CF6" alt="عمل فوتوغرافي 1" class="w-full h-80 object-cover rounded-lg transform transition-transform duration-500 group-hover:scale-105">
+          <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <p class="text-xl font-semibold text-white">تصوير شخصي</p>
+          </div>
+        </div>
+        <div class="panel group relative overflow-hidden rounded-xl cursor-pointer">
+          <!-- The image link was updated to fix the display issue -->
+          <img src="https://scontent.fcai19-8.fna.fbcdn.net/v/t39.30808-6/548739797_1319710639554600_433697442141566132_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=110&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFjItK-QG5S2itommaQ9kfmsTo42YD5uzKxOjjZgPm7MjdPzQPaZIf7NF4P5BRZnykgeTTl2BezBMKV3_4BPRx5&_nc_ohc=PGTd8b0tbGAQ7kNvwHjT47W&_nc_oc=AdkOYImiKt75NqRvNWTBXdzEYB7I27bVo-9nw-nb-MzvWU-8e3oSvbtVEVkLiA15N74&_nc_zt=23&_nc_ht=scontent.fcai19-8.fna&_nc_gid=ZbY1Dp_bsuQw6370-KBVAA&oh=00_AfbyLCsxRvQ0p0CdYBlJLUuBBZYnWR3oXCroNfllFbt7iw&oe=68D24EA1" alt="عمل فوتوغرافي 2" class="w-full h-80 object-cover rounded-lg transform transition-transform duration-500 group-hover:scale-105">
+          <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <p class="text-xl font-semibold text-white">لقطة سينمائية</p>
+          </div>
+        </div>
+        <div class="panel group relative overflow-hidden rounded-xl cursor-pointer">
+          <!-- The image link was updated to a placeholder to fix the display issue -->
+          <img src="https://scontent.fcai19-8.fna.fbcdn.net/v/t39.30808-6/549303815_1319710686221262_6036242745674730664_n.jpg?stp=dst-jpg_p370x247_tt6&_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGgdU96pW_oe2pzoDgivbh8lYrQUIuPzMqVitBQi4_MymRQHUZOFUOxbq6faBV6Qty-shca_O0xRPt0M8IPSMEZ&_nc_ohc=_-eKwcU0ECMQ7kNvwEIPgCj&_nc_oc=AdnCXw7SZhGNJysQ67qQqS4J0XKvct5Tsc_1Ejr7rVrVwpdLunBkvkYSKm9eBvKiFpA&_nc_zt=23&_nc_ht=scontent.fcai19-8.fna&_nc_gid=ZbY1Dp_bsuQw6370-KBVAA&oh=00_AfYw-_7jMU7AhrfcPBWp1nllv72Oev35d4oHT6IqQtXGqw&oe=68D273C3" alt="عمل فوتوغرافي 3" class="w-full h-80 object-cover rounded-lg transform transition-transform duration-500 group-hover:scale-105">
+          <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <p class="text-xl font-semibold text-white">تصوير منتجات</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WhatsApp Contact Section -->
+    <section class="mt-20">
+      <div class="panel whatsapp-contact text-center p-8 max-w-xl mx-auto">
+        <h2 class="text-3xl font-bold mb-4 text-glow-cyan">تواصل معي مباشرة</h2>
+        <p class="text-gray-400 mb-6">للاستفسار عن الخدمات أو لحجز جلسة تصوير خاصة، تواصل الآن عبر واتساب.</p>
+        <a id="whatsapp-btn" href="https://wa.me/+201148689546" class="inline-block px-8 py-4 font-bold rounded-lg text-lg text-gray-900 bg-cyan-400 hover:bg-cyan-500 transition-colors duration-300 transform hover:scale-105">
+          إرسال رسالة الآن
+        </a>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    window.onload = function() {
+      // GSAP Animations
+      gsap.registerPlugin(ScrollTrigger);
+
+      // Hero section animation
+      gsap.from("header > div", { opacity: 0, y: 50, duration: 1.2, ease: "power3.out" });
+      gsap.from("header img", { opacity: 0, scale: 0.8, duration: 1.2, ease: "power3.out", delay: 0.2 });
+
+      // Portfolio cards animation
+      gsap.from(".panel.group", {
+        opacity: 0,
+        y: 50,
+        stagger: 0.2,
+        duration: 1,
+        ease: "power3.out",
+        scrollTrigger: {
+          trigger: ".panel.group",
+          start: "top 80%",
+          toggleActions: "play none none none"
+        }
+      });
+
+      // WhatsApp section animation
+      gsap.from(".whatsapp-contact", {
+        opacity: 0,
+        y: 50,
+        duration: 1,
+        ease: "power3.out",
+        scrollTrigger: {
+          trigger: ".whatsapp-contact",
+          start: "top 80%",
+          toggleActions: "play none none none"
+        }
+      });
+    };
+  </script>
+</body>
+</html>
